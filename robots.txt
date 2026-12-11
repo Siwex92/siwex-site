@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siwex.com.br/sitemap.xml
