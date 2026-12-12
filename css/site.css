@@ -431,3 +431,51 @@ a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 28px 5
 .btn{white-space:normal;text-align:center;line-height:1.2;padding:10px 22px}
 .topo-cta{white-space:nowrap}
 @media (max-width:860px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== revisão de 11/12 (2): página Sobre e princípios ===== */
+.sobre-grade{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:start}
+.sobre-grade .prosa h2{font-size:clamp(30px,3.2vw,42px);margin-top:0}
+.sobre-grade .prosa h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--ouro);margin-top:16px}
+.mercados{background:var(--alt)}
+.mercados ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.mercados li{position:relative;padding-left:22px;font-size:17px;color:var(--ink)}
+.mercados li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;border-radius:2px;background:var(--ouro)}
+.princ .card{background:linear-gradient(180deg,#F5F9FF 0%,#E9F1FE 100%);border:1px solid #CFDDF5;padding:28px 24px 26px;gap:12px}
+.princ .card:hover{transform:translateY(-3px);border-color:var(--azul2);box-shadow:0 26px 50px -30px #1A6CFF80}
+.princ .ico{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--navy);color:var(--ouro2);margin-bottom:4px}
+.princ .ico svg{width:23px;height:23px}
+.princ .card b{font-size:20px}
+.princ .card b::after{content:"";display:block;width:30px;height:2px;border-radius:2px;background:var(--ouro);margin-top:10px}
+@media (max-width:860px){.sobre-grade{grid-template-columns:minmax(0,1fr)}}
+.princ .card span:not(.ico){font-size:16.5px}
+.princ .ico svg{width:24px;height:24px}
+@media (min-width:1041px){.princ .card b{min-height:2.4em;display:flex;flex-direction:column;justify-content:space-between}}
+/* distribuição: nada de item isolado na última linha */
+.passos li{align-content:start}
+.passos.seis{grid-template-columns:repeat(6,minmax(0,1fr))}
+#galeria .galeria{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+#producao .galeria{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:1100px){.passos.seis{grid-template-columns:repeat(3,minmax(0,1fr))}#galeria .galeria{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.passos.seis{grid-template-columns:repeat(2,minmax(0,1fr))}#galeria .galeria,#producao .galeria{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:901px) and (max-width:1040px){.cards.tres{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:641px) and (max-width:900px){.cards.tres .card:last-child:nth-child(odd){grid-column:1/-1}}
+@media (min-width:641px) and (max-width:1100px){.passos:not(.seis){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:700px) and (max-width:1180px){.fatos .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:699px){.fatos .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.fatos .fato:last-child:nth-child(odd){grid-column:1/-1}}
+@media (max-width:520px){.fones figure:last-child:nth-child(odd){grid-column:1/-1}.fones figure:last-child:nth-child(odd) .fone{width:min(48%,215px)}}
+.alt .mercados{background:var(--bg)}
+
+/* ===== planos por solução ===== */
+.planos-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.plano{display:flex;flex-direction:column;gap:12px;padding:28px 26px 24px}
+.plano .rot{margin:0;font:700 15px/1.2 Archivo,sans-serif;font-stretch:108%;color:var(--link)}
+.plano>b{font-size:23px}
+.plano ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--ink);font-size:16.5px}
+.plano li{padding-left:26px;position:relative}
+.plano li::before{content:"";position:absolute;left:2px;top:.5em;width:12px;height:7px;border-left:2.5px solid var(--verde);border-bottom:2.5px solid var(--verde);transform:rotate(-45deg)}
+.plano .para{margin:auto 0 0;padding-top:14px;border-top:1px solid var(--linha);font-size:16px;color:var(--mut)}
+.plano .para strong{color:var(--ink)}
+.plano-acoes{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.planos-obs{margin:28px 0 0;max-width:78ch;color:var(--mut);font-size:17px}
+@media (max-width:1040px){.planos-grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.planos-grade{grid-template-columns:minmax(0,1fr)}}
